@@ -1,0 +1,1 @@
+# lenovo-tab-m10-TB328FU-homeassistant-kiosk
