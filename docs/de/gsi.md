@@ -69,7 +69,7 @@ FAILED` von `-w` ist unkritisch.
 
 Der erste Boot landet im Recovery:
 
-```
+```text
 Can't load Android system. Your data may be corrupt.
 *****NEED TO WIPE USERDATA*****
 REASON IS: [init_user0_failed]
