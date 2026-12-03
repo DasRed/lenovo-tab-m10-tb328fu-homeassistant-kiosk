@@ -1,0 +1,41 @@
+# Lenovo TB328FU on an Android 12 GSI (aosp_arm64, SQ3A.220705.003.A1)
+# Apps that setup.sh removes for user 0 with "pm uninstall -k --user 0".
+#
+# - A pure AOSP 12 GSI has barely any bloat; only cosmetic demo/accessory apps go here.
+#   There is no Play Store and no Google services, so nothing that would fight the kiosk.
+# - Undo: ./setup.sh --restore
+# - Deliberately NOT on the list (needed):
+#     com.android.webview               WebView for the HA dashboard
+#     com.android.inputmethod.latin     keyboard (Wi-Fi / login)
+#     com.android.documentsui           file picker (import the Kite config)
+#     com.android.settings*, systemui, permissioncontroller, packageinstaller
+#     com.android.providers.*, networkstack*, wifi*, phone, server.telecom
+#     com.android.launcher3             removed in step 5 once Kite is the home app
+
+# ----------------------------------------------------------------------------- AOSP demo / accessory apps
+com.android.music                       # music player
+com.android.musicfx                     # audio effects
+com.android.gallery3d                   # gallery
+com.android.camera2                     # camera
+com.android.deskclock                   # clock
+com.android.calendar                    # calendar app (provider stays)
+com.android.contacts                    # contacts app (provider stays)
+com.android.dialer                      # phone app (Wi-Fi tablet)
+com.android.messaging                   # SMS app
+com.android.quicksearchbox              # AOSP search
+com.android.egg                         # easter egg
+com.android.dreams.basic                # screensaver
+com.android.dreams.phototable           # screensaver
+com.android.wallpaper.livepicker        # live wallpapers
+com.android.wallpaperpicker             # wallpapers
+com.android.wallpapercropper            # wallpaper cropper
+com.android.emergency                   # emergency information
+com.android.printspooler                # print service
+com.android.bips                        # print service (IPP)
+com.android.printservice.recommendation # print service recommendations
+com.android.traceur                     # system tracing
+com.android.stk                         # SIM toolkit (Wi-Fi)
+com.android.simappdialog                # SIM dialog
+com.android.apps.tag                    # NFC tag viewer
+org.chromium.webview_shell              # WebView test shell (not the system WebView)
+com.sprd.logmanager                     # Unisoc log manager

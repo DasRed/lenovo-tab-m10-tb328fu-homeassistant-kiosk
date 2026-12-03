@@ -1,0 +1,19 @@
+# local kiosk config (contains dashboard URL and MQTT settings)
+kiosk/kite.env
+
+# Kite AOS build – bring your own, not committed
+kiosk/apk/*.apk
+
+# logs written by setup.sh
+kiosk/logs/
+
+# GSI images and firmware dumps – large binaries, never committed
+*.img
+*.pac
+*.bin
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
